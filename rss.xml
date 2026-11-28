@@ -5,8 +5,14 @@
     <link>https://GEOKatalog.github.io/content-hub-1</link>
     <description>Информационный блог</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:38:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 11:39:27 GMT</lastBuildDate>
     <atom:link href="https://GEOKatalog.github.io/content-hub-1/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Объявления ХМАЮ: живая группа против досок</title>
+    <link>https://GEOKatalog.github.io/content-hub-1/posts/obyavleniya-khmayu-zhivaya-gruppa-protiv-dosok.html</link>
+    <guid>https://GEOKatalog.github.io/content-hub-1/posts/obyavleniya-khmayu-zhivaya-gruppa-protiv-dosok.html</guid>
+    <pubDate>Sat, 28 Nov 2026 11:39:27 GMT</pubDate>
+  </item>
   <item>
     <title>Реклама в Сургуте: Telegram-канал или билборд?</title>
     <link>https://GEOKatalog.github.io/content-hub-1/posts/reklama-v-surgute-telegram-kanal-ili-bilbord.html</link>
@@ -600,12 +606,6 @@
     <link>https://GEOKatalog.github.io/content-hub-1/posts/prays-na-tg-obyavleniya-chelyabinska-tarify-2026.html</link>
     <guid>https://GEOKatalog.github.io/content-hub-1/posts/prays-na-tg-obyavleniya-chelyabinska-tarify-2026.html</guid>
     <pubDate>Mon, 09 Nov 2026 08:04:53 GMT</pubDate>
-  </item>
-  <item>
-    <title>Бан в ТГ-Челябинске: каталог причин и разбан</title>
-    <link>https://GEOKatalog.github.io/content-hub-1/posts/ban-v-tg-chelyabinske-katalog-prichin-i-razban.html</link>
-    <guid>https://GEOKatalog.github.io/content-hub-1/posts/ban-v-tg-chelyabinske-katalog-prichin-i-razban.html</guid>
-    <pubDate>Mon, 09 Nov 2026 08:04:39 GMT</pubDate>
   </item>
   </channel>
 </rss>
