@@ -5,8 +5,14 @@
     <link>https://GEOKatalog.github.io/content-hub-1</link>
     <description>Информационный блог</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:38:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:18:29 GMT</lastBuildDate>
     <atom:link href="https://GEOKatalog.github.io/content-hub-1/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Автодом с рук: кемпер или прицеп в Калининграде?</title>
+    <link>https://GEOKatalog.github.io/content-hub-1/posts/avtodom-s-ruk-kemper-ili-pritsep-v-kaliningrade.html</link>
+    <guid>https://GEOKatalog.github.io/content-hub-1/posts/avtodom-s-ruk-kemper-ili-pritsep-v-kaliningrade.html</guid>
+    <pubDate>Sat, 05 Dec 2026 08:18:29 GMT</pubDate>
+  </item>
   <item>
     <title>Сравнение площадок объявлений Сургут: TG, Авито, VK</title>
     <link>https://GEOKatalog.github.io/content-hub-1/posts/sravnenie-ploshchadok-obyavleniy-surgut-tg-avito-vk.html</link>
@@ -600,12 +606,6 @@
     <link>https://GEOKatalog.github.io/content-hub-1/posts/rayony-chelyabinska-v-tg-obyavleniyakh-gde-iskat.html</link>
     <guid>https://GEOKatalog.github.io/content-hub-1/posts/rayony-chelyabinska-v-tg-obyavleniyakh-gde-iskat.html</guid>
     <pubDate>Mon, 09 Nov 2026 20:00:10 GMT</pubDate>
-  </item>
-  <item>
-    <title>Наушники за 9 500: как я продал DT 990 в НН</title>
-    <link>https://GEOKatalog.github.io/content-hub-1/posts/naushniki-za-9-500-kak-ya-prodal-dt-990-v-nn.html</link>
-    <guid>https://GEOKatalog.github.io/content-hub-1/posts/naushniki-za-9-500-kak-ya-prodal-dt-990-v-nn.html</guid>
-    <pubDate>Mon, 09 Nov 2026 13:41:51 GMT</pubDate>
   </item>
   </channel>
 </rss>
