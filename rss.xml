@@ -5,8 +5,14 @@
     <link>https://GEOKatalog.github.io/content-hub-1</link>
     <description>Информационный блог</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:13:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:15:46 GMT</lastBuildDate>
     <atom:link href="https://GEOKatalog.github.io/content-hub-1/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Дрова Сургут: рейтинг объявлений и проверка объёма</title>
+    <link>https://GEOKatalog.github.io/content-hub-1/posts/drova-surgut-reyting-obyavleniy-i-proverka-obyoma.html</link>
+    <guid>https://GEOKatalog.github.io/content-hub-1/posts/drova-surgut-reyting-obyavleniy-i-proverka-obyoma.html</guid>
+    <pubDate>Sat, 05 Dec 2026 17:15:46 GMT</pubDate>
+  </item>
   <item>
     <title>В дар объявления в Калининграде: сравнение</title>
     <link>https://GEOKatalog.github.io/content-hub-1/posts/v-dar-obyavleniya-v-kaliningrade-sravnenie.html</link>
@@ -600,12 +606,6 @@
     <link>https://GEOKatalog.github.io/content-hub-1/posts/doska-obyavleniy-nsk-zhivotnye-kinpet-ili-pet911.html</link>
     <guid>https://GEOKatalog.github.io/content-hub-1/posts/doska-obyavleniy-nsk-zhivotnye-kinpet-ili-pet911.html</guid>
     <pubDate>Tue, 10 Nov 2026 05:57:17 GMT</pubDate>
-  </item>
-  <item>
-    <title>Купить б/у железную дорогу в НН: 5 проверок</title>
-    <link>https://GEOKatalog.github.io/content-hub-1/posts/kupit-b-u-zheleznuyu-dorogu-v-nn-5-proverok.html</link>
-    <guid>https://GEOKatalog.github.io/content-hub-1/posts/kupit-b-u-zheleznuyu-dorogu-v-nn-5-proverok.html</guid>
-    <pubDate>Tue, 10 Nov 2026 05:57:03 GMT</pubDate>
   </item>
   </channel>
 </rss>
