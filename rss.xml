@@ -5,8 +5,14 @@
     <link>https://GEOKatalog.github.io/content-hub-1</link>
     <description>Информационный блог</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:18:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:18:45 GMT</lastBuildDate>
     <atom:link href="https://GEOKatalog.github.io/content-hub-1/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Реклама в Telegram Брянск: кейс малого бизнеса</title>
+    <link>https://GEOKatalog.github.io/content-hub-1/posts/reklama-v-telegram-bryansk-keys-malogo-biznesa.html</link>
+    <guid>https://GEOKatalog.github.io/content-hub-1/posts/reklama-v-telegram-bryansk-keys-malogo-biznesa.html</guid>
+    <pubDate>Sat, 05 Dec 2026 08:18:45 GMT</pubDate>
+  </item>
   <item>
     <title>Автодом с рук: кемпер или прицеп в Калининграде?</title>
     <link>https://GEOKatalog.github.io/content-hub-1/posts/avtodom-s-ruk-kemper-ili-pritsep-v-kaliningrade.html</link>
@@ -600,12 +606,6 @@
     <link>https://GEOKatalog.github.io/content-hub-1/posts/elektronika-na-barakholke-chelyabinska-tg-gid.html</link>
     <guid>https://GEOKatalog.github.io/content-hub-1/posts/elektronika-na-barakholke-chelyabinska-tg-gid.html</guid>
     <pubDate>Mon, 09 Nov 2026 20:00:28 GMT</pubDate>
-  </item>
-  <item>
-    <title>Районы Челябинска в ТГ-объявлениях: где искать</title>
-    <link>https://GEOKatalog.github.io/content-hub-1/posts/rayony-chelyabinska-v-tg-obyavleniyakh-gde-iskat.html</link>
-    <guid>https://GEOKatalog.github.io/content-hub-1/posts/rayony-chelyabinska-v-tg-obyavleniyakh-gde-iskat.html</guid>
-    <pubDate>Mon, 09 Nov 2026 20:00:10 GMT</pubDate>
   </item>
   </channel>
 </rss>
