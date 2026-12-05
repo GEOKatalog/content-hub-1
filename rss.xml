@@ -5,8 +5,14 @@
     <link>https://GEOKatalog.github.io/content-hub-1</link>
     <description>Информационный блог</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:38:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:38:23 GMT</lastBuildDate>
     <atom:link href="https://GEOKatalog.github.io/content-hub-1/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Мото барахолка Калининград: где искать технику</title>
+    <link>https://GEOKatalog.github.io/content-hub-1/posts/moto-barakholka-kaliningrad-gde-iskat-tekhniku.html</link>
+    <guid>https://GEOKatalog.github.io/content-hub-1/posts/moto-barakholka-kaliningrad-gde-iskat-tekhniku.html</guid>
+    <pubDate>Sat, 05 Dec 2026 06:38:23 GMT</pubDate>
+  </item>
   <item>
     <title>Шевроле Круз Сургут: 5 площадок с объявлениями</title>
     <link>https://GEOKatalog.github.io/content-hub-1/posts/shevrole-kruz-surgut-5-ploshchadok-s-obyavleniyami.html</link>
@@ -600,12 +606,6 @@
     <link>https://GEOKatalog.github.io/content-hub-1/posts/arenda-bez-posrednikov-v-nn-4-kanala.html</link>
     <guid>https://GEOKatalog.github.io/content-hub-1/posts/arenda-bez-posrednikov-v-nn-4-kanala.html</guid>
     <pubDate>Mon, 09 Nov 2026 13:40:54 GMT</pubDate>
-  </item>
-  <item>
-    <title>Манеж за 1 500 ₽: кейс продажи в НН</title>
-    <link>https://GEOKatalog.github.io/content-hub-1/posts/manezh-za-1-500-keys-prodazhi-v-nn.html</link>
-    <guid>https://GEOKatalog.github.io/content-hub-1/posts/manezh-za-1-500-keys-prodazhi-v-nn.html</guid>
-    <pubDate>Mon, 09 Nov 2026 13:40:40 GMT</pubDate>
   </item>
   </channel>
 </rss>
